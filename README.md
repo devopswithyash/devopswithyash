@@ -1,35 +1,43 @@
-# 👋 Hey, I'm Yash Sonar
+# Hi, I'm Yash 👋
 
-I'm a **Site Reliability Engineer (SRE)** and **DevOps Engineer** with 4+ years of experience automating cloud infrastructure and CI/CD pipelines.
+**Senior Site Reliability Engineer.** I build and run cloud platforms on Azure and AWS, mostly Kubernetes, Terraform and observability, plus the infrastructure behind AI/LLM applications.
 
----
-
-### 🔧 What I Work With
-- ☁️ **Cloud**: AWS (Solutions Architect), Azure (AZ-104), currently pursuing CKA
-- 🛠️ **Tools**: Jenkins, Tekton, Terraform, Ansible, GitHub Actions, Helm
-- 🐧 **Linux**: Deep system knowledge, scripting, tuning
-- 📦 **Messaging & Databases**: Kafka, Zookeeper, RabbitMQ, MongoDB, ElasticSearch
-- 📈 **Monitoring**: Prometheus, Grafana, ELK Stack
+**Multi-cloud certified** (AWS and Azure) and Terraform certified, with nearly 6 years of hands-on DevOps and SRE experience. Based in Mumbai, India.
 
 ---
 
-### 💡 What I'm Working On
-- Sharing DevOps tips, projects, and certification prep
-- Creating labs in Kubernetes, IaC, and GitOps
-- Building resources for new DevOps learners
+## 🎯 My goal
 
----
+**Make cloud and DevOps learning free, practical and easy to fit in after work.**
 
-### ☕ Support My Work
-If you like what I build or share, you can [buy me a coffee](https://buymeacoffee.com/yashsonar) ☕  
-Your support helps me keep sharing, teaching, and building.
+I explain topics through real situations: what broke, what you would check, and why one design beats another. No exam dumps, just original questions with full explanations.
 
----
+## 🚧 What I'm working on
 
-### 📫 Connect With Me
-- [LinkedIn](www.linkedin.com/in/yash-sonar-63345218b)
-- [GitHub](https://github.com/devopswithyash)
+| Project | What it is | Status |
+|---|---|---|
+| [AWS Solutions Architect Associate notes](https://github.com/devopswithyash/aws-solutions-architect-associate-notes) | Beginner-friendly lessons with scenario quizzes | Module 1 is live, new modules every weekend |
+| Kubernetes and CKA notes | Troubleshooting scenarios from my CKA prep | Coming soon|
 
----
+## 🛠️ What I work with
 
-Thanks for stopping by! 🚀
+| Area | Tools |
+|---|---|
+| Cloud | Azure, AWS |
+| Containers | Kubernetes (AKS, EKS), Helm, Docker |
+| Infrastructure as code | Terraform, Terragrunt |
+| CI/CD and GitOps | Argo, Jenkins, Tekton |
+| Observability | Grafana, Prometheus, Loki, OpenTelemetry |
+| AI infrastructure | Azure OpenAI workloads: scaling, rate limits, cost |
+
+## 📜 Certifications
+
+- AWS Certified Solutions Architect – Associate
+- Microsoft Certified: Azure Administrator Associate (AZ-104)
+- HashiCorp Certified: Terraform Associate
+
+## 🤝 Let's connect
+
+- Found a mistake or have a topic request? Open an issue on any repo.
+- Say hello on [LinkedIn](https://www.linkedin.com/in/yash-sonar-63345218b).
+- If my notes helped you, you can [buy me a coffee](https://buymeacoffee.com/yashsonar) ☕
