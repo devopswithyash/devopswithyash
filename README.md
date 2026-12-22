@@ -1,6 +1,8 @@
 # Hi, I'm Yash 👋
 
-**Senior Site Reliability Engineer.** I build and run cloud platforms on Azure and AWS, mostly Kubernetes, Terraform and observability, plus the infrastructure behind AI/LLM applications.
+A curious engineer who loves solving problems, sharing knowledge, and helping people earn certifications and gain real-world skills.
+
+**Senior Site Reliability Engineer.** I build and run cloud platforms on AWS and Azure, mostly Kubernetes, Terraform and observability, plus the infrastructure behind AI/LLM applications.
 
 **Multi-cloud certified** (AWS and Azure) and Terraform certified, with nearly 6 years of hands-on DevOps and SRE experience. Based in Mumbai, India.
 
@@ -17,14 +19,16 @@ I explain topics through real situations: what broke, what you would check, and 
 | Project | What it is | Status |
 |---|---|---|
 | [AWS Solutions Architect Associate notes](https://github.com/devopswithyash/aws-solutions-architect-associate-notes) | Beginner-friendly lessons with scenario quizzes | Module 1 is live, new modules every weekend |
-| Kubernetes and CKA notes | Troubleshooting scenarios from my CKA prep | Coming soon|
+| Kubernetes and CKA notes | Troubleshooting scenarios from my CKA prep | After I pass the exam |
+
+**Currently studying for:** CKA, then CKS
 
 ## 🛠️ What I work with
 
 | Area | Tools |
 |---|---|
-| Cloud | Azure, AWS |
-| Containers | Kubernetes (AKS, EKS), Helm, Docker |
+| Cloud | AWS, Azure |
+| Containers | Kubernetes (EKS, AKS), Helm, Docker |
 | Infrastructure as code | Terraform, Terragrunt |
 | CI/CD and GitOps | Argo, Jenkins, Tekton |
 | Observability | Grafana, Prometheus, Loki, OpenTelemetry |
