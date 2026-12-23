@@ -18,7 +18,7 @@ I explain topics through real situations: what broke, what you would check, and 
 
 | Project | What it is | Status |
 |---|---|---|
-| [AWS Solutions Architect Associate notes](https://github.com/devopswithyash/aws-solutions-architect-associate-notes) | Beginner-friendly lessons with scenario quizzes | Module 1 is live, new modules every weekend |
+| [AWS Zero to Architect](https://github.com/devopswithyash/aws-zero-to-architect) | Beginner-friendly lessons with scenario quizzes | Module 1 is live, new modules every weekend |
 | Kubernetes and CKA notes | Troubleshooting scenarios from my CKA prep | After I pass the exam |
 
 **Currently studying for:** CKA, then CKS
